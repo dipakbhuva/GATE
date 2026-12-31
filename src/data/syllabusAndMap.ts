@@ -15,7 +15,7 @@ export const SOURCE_PDFS: SourcePdf[] = [
     year: 2027,
     kind: 'syllabus',
     hasKeyAttached: false,
-    path: '/assets/aistudio/GATE2027-Syllabus_32715417.pdf',
+    path: './assets/aistudio/GATE2027-Syllabus_32715417.pdf',
     note: 'Primary syllabus authority for Section 8 (Databases).',
   },
   {
@@ -23,7 +23,7 @@ export const SOURCE_PDFS: SourcePdf[] = [
     year: 2018,
     kind: 'paper',
     hasKeyAttached: true,
-    path: '/assets/aistudio/2018_CS_971ed8ef.pdf',
+    path: './assets/aistudio/2018_CS_971ed8ef.pdf',
     note: 'Official question paper with answer key attached.',
   },
   {
@@ -31,7 +31,7 @@ export const SOURCE_PDFS: SourcePdf[] = [
     year: 2019,
     kind: 'paper',
     hasKeyAttached: true,
-    path: '/assets/aistudio/2019_CS_aa80100a.pdf',
+    path: './assets/aistudio/2019_CS_aa80100a.pdf',
     note: 'Official question paper with answer key attached.',
   },
   {
@@ -39,7 +39,7 @@ export const SOURCE_PDFS: SourcePdf[] = [
     year: 2020,
     kind: 'paper',
     hasKeyAttached: true,
-    path: '/assets/aistudio/2020_CS_f06a88c8.pdf',
+    path: './assets/aistudio/2020_CS_f06a88c8.pdf',
     note: 'Official question paper with answer key attached.',
   },
   {
@@ -47,7 +47,7 @@ export const SOURCE_PDFS: SourcePdf[] = [
     year: 2021,
     kind: 'paper',
     hasKeyAttached: true,
-    path: '/assets/aistudio/2021_CS_d7c76b95.pdf',
+    path: './assets/aistudio/2021_CS_d7c76b95.pdf',
     note: 'Both shifts with official answer keys attached.',
   },
   {
@@ -55,7 +55,7 @@ export const SOURCE_PDFS: SourcePdf[] = [
     year: 2022,
     kind: 'paper',
     hasKeyAttached: false,
-    path: '/assets/aistudio/2022_CS_18f5db51.pdf',
+    path: './assets/aistudio/2022_CS_18f5db51.pdf',
     note: 'Question paper only; solutions rigorously derived.',
   },
   {
@@ -63,7 +63,7 @@ export const SOURCE_PDFS: SourcePdf[] = [
     year: 2023,
     kind: 'paper',
     hasKeyAttached: false,
-    path: '/assets/aistudio/2023_CS_63eac2f3.pdf',
+    path: './assets/aistudio/2023_CS_63eac2f3.pdf',
     note: 'Question paper only; solutions rigorously derived.',
   },
   {
@@ -71,7 +71,7 @@ export const SOURCE_PDFS: SourcePdf[] = [
     year: 2024,
     kind: 'paper',
     hasKeyAttached: false,
-    path: '/assets/aistudio/2024_CS1_18cf9ac1.pdf',
+    path: './assets/aistudio/2024_CS1_18cf9ac1.pdf',
     note: 'Question paper only; solutions rigorously derived.',
   },
   {
@@ -79,7 +79,7 @@ export const SOURCE_PDFS: SourcePdf[] = [
     year: 2024,
     kind: 'paper',
     hasKeyAttached: false,
-    path: '/assets/aistudio/2024_CS2_b5012f2e.pdf',
+    path: './assets/aistudio/2024_CS2_b5012f2e.pdf',
     note: 'Question paper only; solutions rigorously derived.',
   },
   {
@@ -87,7 +87,7 @@ export const SOURCE_PDFS: SourcePdf[] = [
     year: 2025,
     kind: 'paper',
     hasKeyAttached: false,
-    path: '/assets/aistudio/2025_CS1_81a6517c.pdf',
+    path: './assets/aistudio/2025_CS1_81a6517c.pdf',
     note: 'Question paper only; solutions rigorously derived.',
   },
   {
@@ -95,7 +95,7 @@ export const SOURCE_PDFS: SourcePdf[] = [
     year: 2025,
     kind: 'paper',
     hasKeyAttached: false,
-    path: '/assets/aistudio/2025_CS2_6ed18668.pdf',
+    path: './assets/aistudio/2025_CS2_6ed18668.pdf',
     note: 'Question paper only; solutions rigorously derived.',
   },
   {
@@ -103,7 +103,7 @@ export const SOURCE_PDFS: SourcePdf[] = [
     year: 2026,
     kind: 'paper',
     hasKeyAttached: false,
-    path: '/assets/aistudio/2026_CS1_ccfa649c.pdf',
+    path: './assets/aistudio/2026_CS1_ccfa649c.pdf',
     note: 'Question paper only; solutions rigorously derived.',
   },
   {
@@ -111,7 +111,7 @@ export const SOURCE_PDFS: SourcePdf[] = [
     year: 2026,
     kind: 'paper',
     hasKeyAttached: false,
-    path: '/assets/aistudio/2026_CS2_5016950b.pdf',
+    path: './assets/aistudio/2026_CS2_5016950b.pdf',
     note: 'Question paper only; solutions rigorously derived.',
   },
 ];
